@@ -1,5 +1,21 @@
 [
   {
+    "id": "megamillions-2026-12-22",
+    "lotteryId": "megamillions",
+    "date": "2026-12-22",
+    "main": [
+      13,
+      17,
+      20,
+      32,
+      50
+    ],
+    "bonus": [
+      20
+    ],
+    "jackpot": 0
+  },
+  {
     "id": "megamillions-2026-12-18",
     "lotteryId": "megamillions",
     "date": "2026-12-18",
