@@ -1,5 +1,21 @@
 [
   {
+    "id": "loto-france-2026-12-26",
+    "lotteryId": "loto-france",
+    "date": "2026-12-26",
+    "main": [
+      1,
+      2,
+      12,
+      26,
+      33
+    ],
+    "bonus": [
+      3
+    ],
+    "jackpot": 0
+  },
+  {
     "id": "loto-france-2026-12-25",
     "lotteryId": "loto-france",
     "date": "2026-12-25",

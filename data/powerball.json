@@ -1,5 +1,21 @@
 [
   {
+    "id": "powerball-2026-12-26",
+    "lotteryId": "powerball",
+    "date": "2026-12-26",
+    "main": [
+      27,
+      40,
+      52,
+      65,
+      66
+    ],
+    "bonus": [
+      3
+    ],
+    "jackpot": 0
+  },
+  {
     "id": "powerball-2026-12-23",
     "lotteryId": "powerball",
     "date": "2026-12-23",
